@@ -1,0 +1,469 @@
+{
+  "source": "https://newrize.com/app/assets/original/quran",
+  "range": [
+    29,
+    30
+  ],
+  "valid_ayahs": 129,
+  "surah_counts": {
+    "029": 69,
+    "030": 60
+  },
+  "spoken_characters": 21217,
+  "estimated_full_cost_usd": "0.318255",
+  "changed_for_speech": 75,
+  "changes": [
+    {
+      "surah": 29,
+      "ayah": 1,
+      "original": "Alif-Laam-Meem. (These are individual letters of the Arabic alphabet; Allah and His Messenger know their exact meanings.)",
+      "spoken": "Alif-Laam-Meem. These are individual letters of the Arabic alphabet; Allah and His Messenger know their exact meanings."
+    },
+    {
+      "surah": 29,
+      "ayah": 2,
+      "original": "Do people have this perception; that they will be left alone just by declaring, 'We believed,' and they will not be tested?",
+      "spoken": "Do people have this perception; that they will be left alone just by declaring, We believed, and they will not be tested?"
+    },
+    {
+      "surah": 29,
+      "ayah": 5,
+      "original": "Whosoever hopes to meet Allah; so, indeed the appointed term by Allah (for reward or punishment) is definitely to come, and He is the All-Hearing, the All-Knowing.",
+      "spoken": "Whosoever hopes to meet Allah; so, indeed the appointed term by Allah for reward or punishment is definitely to come, and He is the All-Hearing, the All-Knowing."
+    },
+    {
+      "surah": 29,
+      "ayah": 7,
+      "original": "And those who believed and did good deeds, We will definitely remove (from them) their sins and definitely reward them for the best of all their deeds.",
+      "spoken": "And those who believed and did good deeds, We will definitely remove from them their sins and definitely reward them for the best of all their deeds."
+    },
+    {
+      "surah": 29,
+      "ayah": 10,
+      "original": "And some people say, 'We believe in Allah,' when they are then afflicted with some adversity in the path of Allah, they therefore consider the chaos created by people equal to the punishment from Allah. And if help comes from your Lord, they will hence definitely say, 'We were with you only.' Does Allah not know well what is in the hearts of the entire creation?",
+      "spoken": "And some people say, We believe in Allah, when they are then afflicted with some adversity in the path of Allah, they therefore consider the chaos created by people equal to the punishment from Allah. And if help comes from your Lord, they will hence definitely say, We were with you only. Does Allah not know well what is in the hearts of the entire creation?"
+    },
+    {
+      "surah": 29,
+      "ayah": 12,
+      "original": "And the disbelievers said to the Muslims, 'Follow our path and we will bear your sins,' whereas, they will not bear anything from their sins; they are indeed liars.",
+      "spoken": "And the disbelievers said to the Muslims, Follow our path and we will bear your sins, whereas, they will not bear anything from their sins; they are indeed liars."
+    },
+    {
+      "surah": 29,
+      "ayah": 15,
+      "original": "So, We rescued him and the people in the Ark, and made (the event of) the Ark a sign for the entire world.",
+      "spoken": "So, We rescued him and the people in the Ark, and made the event of the Ark a sign for the entire world."
+    },
+    {
+      "surah": 29,
+      "ayah": 16,
+      "original": "And (remember) Ibrahim, when he said to his people, 'Worship Allah and fear Him, this is better for you, if you knew.'",
+      "spoken": "And remember Ibrahim, when he said to his people, Worship Allah and fear Him, this is better for you, if you knew."
+    },
+    {
+      "surah": 29,
+      "ayah": 17,
+      "original": "'You therefore worship only idols instead of Allah and forge a clear lie. Indeed, those whom you worship instead of Allah are not at all the owner of your sustenance; therefore, seek sustenance from Allah, and worship Him, and be grateful to Him. You are to return towards only Him.'",
+      "spoken": "You therefore worship only idols instead of Allah and forge a clear lie. Indeed, those whom you worship instead of Allah are not at all the owner of your sustenance; therefore, seek sustenance from Allah, and worship Him, and be grateful to Him. You are to return towards only Him."
+    },
+    {
+      "surah": 29,
+      "ayah": 18,
+      "original": "'And if you belie; so, many nations have belied before you. And the Messenger is not responsible except to clearly convey (the message).'",
+      "spoken": "And if you belie; so, many nations have belied before you. And the Messenger is not responsible except to clearly convey the message."
+    },
+    {
+      "surah": 29,
+      "ayah": 19,
+      "original": "Have they not seen how Allah originates creation then will create it again? Indeed, that is (very) easy for Allah.",
+      "spoken": "Have they not seen how Allah originates creation then will create it again? Indeed, that is very easy for Allah."
+    },
+    {
+      "surah": 29,
+      "ayah": 20,
+      "original": "Say you (O Beloved), 'Travel in the land, see how He initially creates? Then Allah brings forth the second growth (i.e. re-creation on the Day of Judgement); indeed, Allah is Able to do all things.'",
+      "spoken": "Say you O Beloved, Travel in the land, see how He initially creates? Then Allah brings forth the second growth that is re-creation on the Day of Judgement; indeed, Allah is Able to do all things."
+    },
+    {
+      "surah": 29,
+      "ayah": 22,
+      "original": "Neither can you escape (from His control) in the earth nor in the sky; and for you, other than Allah, there is neither any problem-solver nor any helper.",
+      "spoken": "Neither can you escape from His control in the earth nor in the sky; and for you, other than Allah, there is neither any problem-solver nor any helper."
+    },
+    {
+      "surah": 29,
+      "ayah": 24,
+      "original": "So, his people could not answer him except to say this; 'Kill him or burn him.' Allah henceforth rescued him from the fire; indeed, in this are definitely signs for the believers.",
+      "spoken": "So, his people could not answer him except to say this; Kill him or burn him. Allah henceforth rescued him from the fire; indeed, in this are definitely signs for the believers."
+    },
+    {
+      "surah": 29,
+      "ayah": 25,
+      "original": "And Ibrahim said, 'You have chosen idols instead of Allah with whom your friendship is only in the life of this world. Then, on the Day of Resurrection, one will deny the other and one will curse the other, and the abode for all of you is Hell, and you do not have any supporter.'",
+      "spoken": "And Ibrahim said, You have chosen idols instead of Allah with whom your friendship is only in the life of this world. Then, on the Day of Resurrection, one will deny the other and one will curse the other, and the abode for all of you is Hell, and you do not have any supporter."
+    },
+    {
+      "surah": 29,
+      "ayah": 26,
+      "original": "So, Loot believed in him (Ibrahim), and Ibrahim said, 'I am migrating towards my Lord; indeed, only He is the Dignified, the Wise.'",
+      "spoken": "So, Loot believed in him Ibrahim, and Ibrahim said, I am migrating towards my Lord; indeed, only He is the Dignified, the Wise."
+    },
+    {
+      "surah": 29,
+      "ayah": 28,
+      "original": "And We rescued Loot when he said to his people, 'You indeed commit a shameful act, which no one in creation has ever done before you.'",
+      "spoken": "And We rescued Loot when he said to his people, You indeed commit a shameful act, which no one in creation has ever done before you."
+    },
+    {
+      "surah": 29,
+      "ayah": 29,
+      "original": "'Do you commit the shameless act with men, and cut off paths (i.e. commit robbery), and you utter evils in your gathering?' So, his people had no answer except to say this; 'Bring the punishment of Allah upon us, if you are truthful.'",
+      "spoken": "Do you commit the shameless act with men, and cut off paths that is commit robbery, and you utter evils in your gathering? So, his people had no answer except to say this; Bring the punishment of Allah upon us, if you are truthful."
+    },
+    {
+      "surah": 29,
+      "ayah": 30,
+      "original": "He submitted, 'O my Lord, help me against these corrupt people.'",
+      "spoken": "He submitted, O my Lord, help me against these corrupt people."
+    },
+    {
+      "surah": 29,
+      "ayah": 31,
+      "original": "And when Our angels came with glad tidings to Ibrahim, they said, 'We will definitely destroy the people of this town; indeed, its residents are unjust.'",
+      "spoken": "And when Our angels came with glad tidings to Ibrahim, they said, We will definitely destroy the people of this town; indeed, its residents are unjust."
+    },
+    {
+      "surah": 29,
+      "ayah": 32,
+      "original": "He (Ibrahim) said, 'Loot is in it.' They said, 'We know very well whatever is in it. We shall definitely rescue him and his family, except his wife; she is amongst those who remain behind.'",
+      "spoken": "He Ibrahim said, Loot is in it. They said, We know very well whatever is in it. We shall definitely rescue him and his family, except his wife; she is amongst those who remain behind."
+    },
+    {
+      "surah": 29,
+      "ayah": 33,
+      "original": "And when Our angels (in the form of handsome young boys) came to Loot, he was unhappy at their arrival and felt sad because of them (since he was aware of the immoral habit of his people), and they said, 'Do not fear nor grieve; we will definitely rescue you and your family, except your wife; she is of those who remain behind.'",
+      "spoken": "And when Our angels in the form of handsome young boys came to Loot, he was unhappy at their arrival and felt sad because of them since he was aware of the immoral habit of his people, and they said, Do not fear nor grieve; we will definitely rescue you and your family, except your wife; she is of those who remain behind."
+    },
+    {
+      "surah": 29,
+      "ayah": 34,
+      "original": "'Indeed, We are going to bring down a punishment from the sky upon the residents of this town; the recompense of their disobedience.'",
+      "spoken": "Indeed, We are going to bring down a punishment from the sky upon the residents of this town; the recompense of their disobedience."
+    },
+    {
+      "surah": 29,
+      "ayah": 35,
+      "original": "And We have undoubtedly kept from it (i.e. the demolished houses or pelted stones) a clear sign for the people of intellect.",
+      "spoken": "And We have undoubtedly kept from it that is the demolished houses or pelted stones a clear sign for the people of intellect."
+    },
+    {
+      "surah": 29,
+      "ayah": 36,
+      "original": "And We sent towards Madyan their compatriot Shu'ayb, he therefore said, 'O my people! Worship Allah, and anticipate the Last Day, and do not roam the earth spreading turmoil۔",
+      "spoken": "And We sent towards Madyan their compatriot Shu'ayb, he therefore said, O my people! Worship Allah, and anticipate the Last Day, and do not roam the earth spreading turmoil."
+    },
+    {
+      "surah": 29,
+      "ayah": 37,
+      "original": "So, they denied him, thereupon the earthquake seized them; so, in the morning, they remained lying (dead) on their knees in their homes.",
+      "spoken": "So, they denied him, thereupon the earthquake seized them; so, in the morning, they remained lying dead on their knees in their homes."
+    },
+    {
+      "surah": 29,
+      "ayah": 38,
+      "original": "And We destroyed (the tribes of) 'Aad and Thamood, and you have already come to know their dwellings. The Devil made their deeds appear good to them and prevented them from the (straight) path, and they could perceive (between right and wrong).",
+      "spoken": "And We destroyed the tribes of Aad and Thamood, and you have already come to know their dwellings. The Devil made their deeds appear good to them and prevented them from the straight path, and they could perceive between right and wrong."
+    },
+    {
+      "surah": 29,
+      "ayah": 39,
+      "original": "And (We destroyed) Qaaroon, Fir'awn and Haamaan. And Moosa indeed came to them with clear signs; so, they were arrogant in the land, and they were not to escape from Us.",
+      "spoken": "And We destroyed Qaaroon, Fir'awn and Haamaan. And Moosa indeed came to them with clear signs; so, they were arrogant in the land, and they were not to escape from Us."
+    },
+    {
+      "surah": 29,
+      "ayah": 40,
+      "original": "Henceforth, We caught each one upon his sin; consequently, amongst them is the one upon whom We sent a shower of stones (i.e. the nation of Loot), and amongst them is the one who was seized by the Scream (i.e. the nation of Thamood), and amongst them is the one whom We caused to sink in the earth (i.e. Qaaroon), and amongst them is the one whom We drowned (i.e. Fir'awn and his people); it did not befit Allah's Majesty to oppress them; yes, they were transgressing their own souls.",
+      "spoken": "Henceforth, We caught each one upon his sin; consequently, amongst them is the one upon whom We sent a shower of stones that is the nation of Loot, and amongst them is the one who was seized by the Scream that is the nation of Thamood, and amongst them is the one whom We caused to sink in the earth that is Qaaroon, and amongst them is the one whom We drowned that is Fir'awn and his people; it did not befit Allah Majesty to oppress them; yes, they were transgressing their own souls."
+    },
+    {
+      "surah": 29,
+      "ayah": 41,
+      "original": "The example of those who have chosen masters other than Allah is like that of a spider; it makes its house of web; and indeed, the weakest house of all is that of a spider. How nice it would have been (for them) if only they knew.",
+      "spoken": "The example of those who have chosen masters other than Allah is like that of a spider; it makes its house of web; and indeed, the weakest house of all is that of a spider. How nice it would have been for them if only they knew."
+    },
+    {
+      "surah": 29,
+      "ayah": 46,
+      "original": "And O Muslims, do not dispute with the People of the Book but in the best manner, except (with) those amongst them who oppress. And say (to them), 'We believe in what has been sent down towards us and what has been sent towards you, and our and your God is One, and we have submitted ourselves to Him.'",
+      "spoken": "And O Muslims, do not dispute with the People of the Book but in the best manner, except with those amongst them who oppress. And say to them, We believe in what has been sent down towards us and what has been sent towards you, and our and your God is One, and we have submitted ourselves to Him."
+    },
+    {
+      "surah": 29,
+      "ayah": 47,
+      "original": "And this is how We sent down the Book (i.e. the Qur'aan) to you, O Beloved. So, those to whom We (previously) gave the Book believe in it, and some amongst these (people of Makkah) are those who believe in it, and no one rejects Our verses except the disbelievers.",
+      "spoken": "And this is how We sent down the Book that is the Qur'aan to you, O Beloved. So, those to whom We previously gave the Book believe in it, and some amongst these people of Makkah are those who believe in it, and no one rejects Our verses except the disbelievers."
+    },
+    {
+      "surah": 29,
+      "ayah": 48,
+      "original": "And (O Beloved) you were not reading any Book before it, nor writing anything with your own hand; in that case, the people of falsehood would have definitely doubted.",
+      "spoken": "And O Beloved you were not reading any Book before it, nor writing anything with your own hand; in that case, the people of falsehood would have definitely doubted."
+    },
+    {
+      "surah": 29,
+      "ayah": 50,
+      "original": "And they said, 'Why did some signs not come down to him from his Lord?' Say you (O Beloved), ‘The signs are only with Allah, and I am purely a clear warner.'",
+      "spoken": "And they said, Why did some signs not come down to him from his Lord? Say you O Beloved, The signs are only with Allah, and I am purely a clear warner."
+    },
+    {
+      "surah": 29,
+      "ayah": 52,
+      "original": "Say you (O Beloved), 'Allah is sufficient as a Witness between me and you; He knows whatever is in the heavens and in the earth. And those who believed in falsehood and disbelieved in Allah, it is they who are in loss.'",
+      "spoken": "Say you O Beloved, Allah is sufficient as a Witness between me and you; He knows whatever is in the heavens and in the earth. And those who believed in falsehood and disbelieved in Allah, it is they who are in loss."
+    },
+    {
+      "surah": 29,
+      "ayah": 53,
+      "original": "And they urge you to hasten the punishment; and if a time had not been fixed (for their punishment), the punishment would have therefore certainly come upon them; and it will definitely come upon them all of a sudden whilst they will be unaware.",
+      "spoken": "And they urge you to hasten the punishment; and if a time had not been fixed for their punishment, the punishment would have therefore certainly come upon them; and it will definitely come upon them all of a sudden whilst they will be unaware."
+    },
+    {
+      "surah": 29,
+      "ayah": 55,
+      "original": "The Day when the punishment will encircle them from above them and from below their feet, and He will say, 'Taste the flavour of your deeds.'",
+      "spoken": "The Day when the punishment will encircle them from above them and from below their feet, and He will say, Taste the flavour of your deeds."
+    },
+    {
+      "surah": 29,
+      "ayah": 58,
+      "original": "And indeed, those who believed and did good deeds, We will definitely place them on upper chambers of Paradise beneath which rivers would be flowing; they shall live therein forever; what an excellent reward of the doers (of good).",
+      "spoken": "And indeed, those who believed and did good deeds, We will definitely place them on upper chambers of Paradise beneath which rivers would be flowing; they shall live therein forever; what an excellent reward of the doers of good."
+    },
+    {
+      "surah": 29,
+      "ayah": 61,
+      "original": "And if you ask them, 'Who created the heavens and the earth, and made the sun and the moon subservient?' So, they will definitely say, 'Allah.' So, to where are they turning away?",
+      "spoken": "And if you ask them, Who created the heavens and the earth, and made the sun and the moon subservient? So, they will definitely say, Allah. So, to where are they turning away?"
+    },
+    {
+      "surah": 29,
+      "ayah": 63,
+      "original": "And if you ask them, 'Who sent down water from the sky; so, He thereby revived the earth after its death?' So, they will definitely say, 'Allah.' You proclaim, 'All praise is due to Allah,' rather, most of them are unintelligent.",
+      "spoken": "And if you ask them, Who sent down water from the sky; so, He thereby revived the earth after its death? So, they will definitely say, Allah. You proclaim, All praise is due to Allah, rather, most of them are unintelligent."
+    },
+    {
+      "surah": 29,
+      "ayah": 64,
+      "original": "And this worldly life is nothing but amusement and play. And indeed, the abode of the Hereafter, only that is definitely the true life. How nice would it have been (for them), if they knew.",
+      "spoken": "And this worldly life is nothing but amusement and play. And indeed, the abode of the Hereafter, only that is definitely the true life. How nice would it have been for them, if they knew."
+    },
+    {
+      "surah": 29,
+      "ayah": 65,
+      "original": "And when they board the boats, they call upon Allah, purely believing in only Him. Then, when He brings them safely to the land, they immediately begin ascribing partners (to Him).",
+      "spoken": "And when they board the boats, they call upon Allah, purely believing in only Him. Then, when He brings them safely to the land, they immediately begin ascribing partners to Him."
+    },
+    {
+      "surah": 29,
+      "ayah": 66,
+      "original": "That they may be ungrateful of Our favours, and benefit (from the respite given to them); thus, they will soon come to know.",
+      "spoken": "That they may be ungrateful of Our favours, and benefit from the respite given to them; thus, they will soon come to know."
+    },
+    {
+      "surah": 29,
+      "ayah": 68,
+      "original": "And who is more unjust than the one who fabricates lie against Allah, or belies the truth when it comes to him? Is there no place in Hell for the disbelievers? (There is definitely enough place.)",
+      "spoken": "And who is more unjust than the one who fabricates lie against Allah, or belies the truth when it comes to him? Is there no place in Hell for the disbelievers? There is definitely enough place."
+    },
+    {
+      "surah": 30,
+      "ayah": 1,
+      "original": "Alif-Laam-Meem. (These are individual letters of the Arabic alphabet; Allah and His Messenger know their exact meanings.)",
+      "spoken": "Alif-Laam-Meem. These are individual letters of the Arabic alphabet; Allah and His Messenger know their exact meanings."
+    },
+    {
+      "surah": 30,
+      "ayah": 4,
+      "original": "Within a few years. Command belongs to Allah only, before and after (the dominance of the Romans); and the believers will rejoice on that day.",
+      "spoken": "Within a few years. Command belongs to Allah only, before and after the dominance of the Romans; and the believers will rejoice on that day."
+    },
+    {
+      "surah": 30,
+      "ayah": 6,
+      "original": "The promise of Allah (is solid); Allah does not evade His promise, but most people know not.",
+      "spoken": "The promise of Allah is solid; Allah does not evade His promise, but most people know not."
+    },
+    {
+      "surah": 30,
+      "ayah": 7,
+      "original": "They know (only) that which is apparent to the eyes of the worldly life and are totally neglectful of the Hereafter.",
+      "spoken": "They know only that which is apparent to the eyes of the worldly life and are totally neglectful of the Hereafter."
+    },
+    {
+      "surah": 30,
+      "ayah": 9,
+      "original": "And did they not travel in the land that they could see what was the outcome of those before them? They were stronger than them, and cultivated the land and inhabited it more than them. And their Messengers came to them with clear signs, it did not hence befit Allah's Majesty to oppress them. Yes, it was they who used to wrong themselves.",
+      "spoken": "And did they not travel in the land that they could see what was the outcome of those before them? They were stronger than them, and cultivated the land and inhabited it more than them. And their Messengers came to them with clear signs, it did not hence befit Allah Majesty to oppress them. Yes, it was they who used to wrong themselves."
+    },
+    {
+      "surah": 30,
+      "ayah": 13,
+      "original": "And the partners they ascribed will not be their intercessors, and they (i.e. the polytheists) will deny their associates.",
+      "spoken": "And the partners they ascribed will not be their intercessors, and they that is the polytheists will deny their associates."
+    },
+    {
+      "surah": 30,
+      "ayah": 14,
+      "original": "And when the Day of Resurrection will be established, on that Day they (i.e. the believers and the disbelievers) will separate.",
+      "spoken": "And when the Day of Resurrection will be established, on that Day they that is the believers and the disbelievers will separate."
+    },
+    {
+      "surah": 30,
+      "ayah": 15,
+      "original": "So, those who believed and did good deeds, they will be entertained in the seedbed of the garden (of Paradise).",
+      "spoken": "So, those who believed and did good deeds, they will be entertained in the seedbed of the garden of Paradise."
+    },
+    {
+      "surah": 30,
+      "ayah": 16,
+      "original": "And those who disbelieved, and belied Our verses and meeting (Allah) in the Hereafter, they will be shoved into the punishment.",
+      "spoken": "And those who disbelieved, and belied Our verses and meeting Allah in the Hereafter, they will be shoved into the punishment."
+    },
+    {
+      "surah": 30,
+      "ayah": 19,
+      "original": "He brings forth the living from the dead and brings forth the dead from the living, and He revives the earth after its death; and this is how you will be brought out (from the graves).",
+      "spoken": "He brings forth the living from the dead and brings forth the dead from the living, and He revives the earth after its death; and this is how you will be brought out from the graves."
+    },
+    {
+      "surah": 30,
+      "ayah": 23,
+      "original": "And amongst His signs is your sleeping during the night and the day, and seeking His benevolence (i.e. sustenance); indeed, in this are signs for the people who listen.",
+      "spoken": "And amongst His signs is your sleeping during the night and the day, and seeking His benevolence that is sustenance; indeed, in this are signs for the people who listen."
+    },
+    {
+      "surah": 30,
+      "ayah": 25,
+      "original": "And amongst His signs is that the heavens and the earth are established by His command; then, when He will call upon you (i.e. to extract you) from the earth, you will thereupon come forth.",
+      "spoken": "And amongst His signs is that the heavens and the earth are established by His command; then, when He will call upon you that is to extract you from the earth, you will thereupon come forth."
+    },
+    {
+      "surah": 30,
+      "ayah": 28,
+      "original": "(O polytheists!) He narrates for you an example from your own personal condition; are there any slaves whom you possess equal with you in this (wealth), which We have provided as sustenance for you; would you fear them (for spending your wealth) just as you fear one another amongst yourselves? This is how We illustrate detailed signs for the people of intellect.",
+      "spoken": "O polytheists! He narrates for you an example from your own personal condition; are there any slaves whom you possess equal with you in this wealth, which We have provided as sustenance for you; would you fear them for spending your wealth just as you fear one another amongst yourselves? This is how We illustrate detailed signs for the people of intellect."
+    },
+    {
+      "surah": 30,
+      "ayah": 30,
+      "original": "So (O Beloved), set your face upright (i.e. be steadfast on the religion) for the obedience of Allah; devoted solely to Him, (that is) the established nature by Allah upon which He has created people. Do not change what Allah has created; this is the straight religion, but most people know not.",
+      "spoken": "So O Beloved, set your face upright that is be steadfast on the religion for the obedience of Allah; devoted solely to Him, that is the established nature by Allah upon which He has created people. Do not change what Allah has created; this is the straight religion, but most people know not."
+    },
+    {
+      "surah": 30,
+      "ayah": 31,
+      "original": "And fear Him whilst returning towards Him (in repentance), and keep Salah established, and never be of the polytheists.",
+      "spoken": "And fear Him whilst returning towards Him in repentance, and keep Salah established, and never be of the polytheists."
+    },
+    {
+      "surah": 30,
+      "ayah": 34,
+      "original": "That they may be ungrateful of Our bestowal; 'Therefore, enjoy (for a short while).' You will soon come to know.",
+      "spoken": "That they may be ungrateful of Our bestowal; Therefore, enjoy for a short while. You will soon come to know."
+    },
+    {
+      "surah": 30,
+      "ayah": 39,
+      "original": "And whatever (wealth) which you give to receive interest, that the creditor's wealth may increase; so, that will not increase before Allah. And the charity which you give seeking the pleasure of Allah, so only for them (i.e. those who give charity) is manifold (reward).",
+      "spoken": "And whatever wealth which you give to receive interest, that the creditor's wealth may increase; so, that will not increase before Allah. And the charity which you give seeking the pleasure of Allah, so only for them that is those who give charity is manifold reward."
+    },
+    {
+      "surah": 30,
+      "ayah": 40,
+      "original": "It is Allah Who created you, then provided you sustenance, then will cause you to die, then will give you life again. Is there any amongst your associated partners who can also do any of these things? Purity and Supremacy is to Him from their ascribing partners (to Him).",
+      "spoken": "It is Allah Who created you, then provided you sustenance, then will cause you to die, then will give you life again. Is there any amongst your associated partners who can also do any of these things? Purity and Supremacy is to Him from their ascribing partners to Him."
+    },
+    {
+      "surah": 30,
+      "ayah": 41,
+      "original": "Turmoil appeared in the land and the sea because of the evil deeds which people's hands have earned, so that they taste the flavour of some of their (evil) deeds; perhaps they abstain.",
+      "spoken": "Turmoil appeared in the land and the sea because of the evil deeds which people's hands have earned, so that they taste the flavour of some of their evil deeds; perhaps they abstain."
+    },
+    {
+      "surah": 30,
+      "ayah": 42,
+      "original": "Say you (O Beloved), 'Travel the land; observe how was the outcome of the people of the past; and most of them were polytheists.'",
+      "spoken": "Say you O Beloved, Travel the land; observe how was the outcome of the people of the past; and most of them were polytheists."
+    },
+    {
+      "surah": 30,
+      "ayah": 43,
+      "original": "So, set your face upright for worship before there comes a Day from Allah, which cannot be averted; on that Day they (the people) will be split up.",
+      "spoken": "So, set your face upright for worship before there comes a Day from Allah, which cannot be averted; on that Day they the people will be split up."
+    },
+    {
+      "surah": 30,
+      "ayah": 44,
+      "original": "Whoever disbelieves, then the misery of his disbelief is only on him; and those who do good deeds are preparing (comforts of Paradise) for themselves.",
+      "spoken": "Whoever disbelieves, then the misery of his disbelief is only on him; and those who do good deeds are preparing comforts of Paradise for themselves."
+    },
+    {
+      "surah": 30,
+      "ayah": 48,
+      "original": "It is Allah Who sends the winds raising the clouds, then spreads them in (the space of) the sky as He wills, and shatters them, so that you may see the rain pouring from its midst; so when He delivers it upon whomsoever He wills amongst His bondsmen, thereupon they rejoice.",
+      "spoken": "It is Allah Who sends the winds raising the clouds, then spreads them in the space of the sky as He wills, and shatters them, so that you may see the rain pouring from its midst; so when He delivers it upon whomsoever He wills amongst His bondsmen, thereupon they rejoice."
+    },
+    {
+      "surah": 30,
+      "ayah": 49,
+      "original": "Although, they had lost hope before it (i.e. before the rain) was sent down (upon them).",
+      "spoken": "Although, they had lost hope before it that is before the rain was sent down upon them."
+    },
+    {
+      "surah": 30,
+      "ayah": 50,
+      "original": "Therefore, observe the effect of Allah's Mercy; how He revives the earth after its death. He will indeed resurrect the dead, and He is Able to do all things.",
+      "spoken": "Therefore, observe the effect of Allah Mercy; how He revives the earth after its death. He will indeed resurrect the dead, and He is Able to do all things."
+    },
+    {
+      "surah": 30,
+      "ayah": 51,
+      "original": "And if We send any wind and they see their harvest (turned) yellow because of it, they hence definitely start becoming ungrateful thereafter.",
+      "spoken": "And if We send any wind and they see their harvest turned yellow because of it, they hence definitely start becoming ungrateful thereafter."
+    },
+    {
+      "surah": 30,
+      "ayah": 52,
+      "original": "This is why you cannot make the dead (i.e. the disbelievers) hear, nor can you make the deaf hear the call; when they turn away showing their backs.",
+      "spoken": "This is why you cannot make the dead that is the disbelievers hear, nor can you make the deaf hear the call; when they turn away showing their backs."
+    },
+    {
+      "surah": 30,
+      "ayah": 55,
+      "original": "And when the Day of Resurrection will be established, the culprits will swear that they did not stay except for a moment; this is how they were turned away (from the truth due to their unruliness).",
+      "spoken": "And when the Day of Resurrection will be established, the culprits will swear that they did not stay except for a moment; this is how they were turned away from the truth due to their unruliness."
+    },
+    {
+      "surah": 30,
+      "ayah": 56,
+      "original": "And those who had received knowledge and had faith said (to the disbelievers), 'You have indeed remained (in your graves) until the Day of Resurrection as decreed by Allah. So, this is the Day of Resurrection, but you were unaware.'",
+      "spoken": "And those who had received knowledge and had faith said to the disbelievers, You have indeed remained in your graves until the Day of Resurrection as decreed by Allah. So, this is the Day of Resurrection, but you were unaware."
+    },
+    {
+      "surah": 30,
+      "ayah": 58,
+      "original": "And indeed, We have illustrated all types of examples for the people in this Qur'aan. And if you bring a sign to them, the disbelievers will definitely say, 'You are not but on falsehood.'",
+      "spoken": "And indeed, We have illustrated all types of examples for the people in this Qur'aan. And if you bring a sign to them, the disbelievers will definitely say, You are not but on falsehood."
+    },
+    {
+      "surah": 30,
+      "ayah": 59,
+      "original": "This is how Allah sets a seal upon the hearts of the ignorant (due to their unwillingness to accept the truth).",
+      "spoken": "This is how Allah sets a seal upon the hearts of the ignorant due to their unwillingness to accept the truth."
+    }
+  ],
+  "errors": [],
+  "timestamp": "2026-11-28T12:51:24.807784+00:00"
+}

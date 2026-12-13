@@ -1,0 +1,1 @@
+{"ayah": "026/038", "attempt": 1, "at": "2026-11-28T11:44:17.823107+00:00", "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"All backends are busy. Please retry shortly.\",\n    \"type\": \"rate_limit_error\",\n    \"param\": null,\n    \"code\": \"rate_limit_exceeded\"\n  }\n}"}

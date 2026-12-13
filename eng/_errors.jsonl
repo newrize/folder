@@ -1,0 +1,2 @@
+{"ayah": "050/042", "attempt": 1, "at": "2026-11-28T11:44:56.736867+00:00", "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"All backends are busy. Please retry shortly.\",\n    \"type\": \"rate_limit_error\",\n    \"param\": null,\n    \"code\": \"rate_limit_exceeded\"\n  }\n}"}
+{"ayah": "098/002", "attempt": 1, "at": "2026-11-28T12:57:32.151883+00:00", "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"All backends are busy. Please retry shortly.\",\n    \"type\": \"rate_limit_error\",\n    \"param\": null,\n    \"code\": \"rate_limit_exceeded\"\n  }\n}"}

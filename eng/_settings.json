@@ -1,0 +1,16 @@
+{
+  "voice_fingerprint": "e3404de7885e253843d5380a5cc462c631c09d6eca692156f062fb70321d6668",
+  "voice_settings": {
+    "model": "higgs-tts-3",
+    "mode": "direct_reference",
+    "reference_sha256": "d0f0b9e3d8ab01260392a17dee581a740c0d190b80acc8b59d832e9405b828fb",
+    "reference_transcript": "In the name of Allah, the Most Gracious, the Most Merciful. Every good deed has a reward, the Lord of all creation. The Most Gracious, the Most Merciful. The Master of the Day of Recompense. He knows what is hidden and what is clear. Indeed, Allah is full of mercy and grace. grant us Your mercy, guide us to the right way, and give us peace in this life and in the life to come.",
+    "disable_text_normalization": true,
+    "format": "mp3",
+    "normalizer_version": "english-v3-allah-no-s-original-order"
+  },
+  "reference_file": "_reference_d0f0b9e3d8ab0126.wav",
+  "created_at": "2026-11-28T07:32:32.384030+00:00",
+  "language": "english",
+  "quran_source": "https://newrize.com/app/assets/original/quran"
+}

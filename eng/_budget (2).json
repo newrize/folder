@@ -1,0 +1,10 @@
+{
+  "balance_snapshot_usd": "9.0",
+  "reserve_usd": "0.25",
+  "estimated_spent_usd": "3.181920",
+  "estimated_request_ceiling_usd": "3.182940",
+  "snapshot_at": "2026-11-28T09:56:09.200598+00:00",
+  "description": "Local estimate only; includes potentially billable failed attempts.",
+  "last_attempt_at": "2026-11-28T13:01:19.964404+00:00",
+  "last_success_at": "2026-11-28T13:01:22.548551+00:00"
+}

@@ -1,0 +1,224 @@
+{
+  "source": "https://newrize.com/app/assets/original/quran",
+  "range": [
+    88,
+    90
+  ],
+  "valid_ayahs": 76,
+  "surah_counts": {
+    "088": 26,
+    "089": 30,
+    "090": 20
+  },
+  "spoken_characters": 4004,
+  "estimated_full_cost_usd": "0.060060",
+  "changed_for_speech": 34,
+  "changes": [
+    {
+      "surah": 88,
+      "ayah": 1,
+      "original": "Certainly, the news has come to you of that calamity which will engulf (everything).",
+      "spoken": "Certainly, the news has come to you of that calamity which will engulf everything."
+    },
+    {
+      "surah": 88,
+      "ayah": 2,
+      "original": "Many faces (i.e. the faces of all the disbelievers) will be disgraced on that Day.",
+      "spoken": "Many faces that is the faces of all the disbelievers will be disgraced on that Day."
+    },
+    {
+      "surah": 88,
+      "ayah": 3,
+      "original": "Labouring (uselessly by worshipping false deities), striving hard.",
+      "spoken": "Labouring uselessly by worshipping false deities, striving hard."
+    },
+    {
+      "surah": 88,
+      "ayah": 4,
+      "original": "(Yet they are) going into the Blazing Fire.",
+      "spoken": "Yet they are going into the Blazing Fire."
+    },
+    {
+      "surah": 88,
+      "ayah": 8,
+      "original": "Many faces (i.e. of the believers) will be in serenity on that Day.",
+      "spoken": "Many faces that is of the believers will be in serenity on that Day."
+    },
+    {
+      "surah": 88,
+      "ayah": 17,
+      "original": "So, do they not see the camel, (as to) how it had been created?",
+      "spoken": "So, do they not see the camel, as to how it had been created?"
+    },
+    {
+      "surah": 88,
+      "ayah": 18,
+      "original": "And the sky, (as to) how it has been raised high?",
+      "spoken": "And the sky, as to how it has been raised high?"
+    },
+    {
+      "surah": 88,
+      "ayah": 19,
+      "original": "And the mountains, (as to) how they have been fixed firmly?",
+      "spoken": "And the mountains, as to how they have been fixed firmly?"
+    },
+    {
+      "surah": 88,
+      "ayah": 20,
+      "original": "And the earth, (as to) how it has been spread out?",
+      "spoken": "And the earth, as to how it has been spread out?"
+    },
+    {
+      "surah": 88,
+      "ayah": 21,
+      "original": "Therefore, you (O Beloved) advise (them); you are purely the one who advises.",
+      "spoken": "Therefore, you O Beloved advise them; you are purely the one who advises."
+    },
+    {
+      "surah": 89,
+      "ayah": 6,
+      "original": "Did you not see how your Lord dealt with (the nation of) 'Aad?",
+      "spoken": "Did you not see how your Lord dealt with the nation of Aad?"
+    },
+    {
+      "surah": 89,
+      "ayah": 7,
+      "original": "The people of Iram (this is the name of a city) who were exceptionally tall.",
+      "spoken": "The people of Iram this is the name of a city who were exceptionally tall."
+    },
+    {
+      "surah": 89,
+      "ayah": 9,
+      "original": "And the (tribe of) Thamood, who carved out rocks in the valley.",
+      "spoken": "And the tribe of Thamood, who carved out rocks in the valley."
+    },
+    {
+      "surah": 89,
+      "ayah": 10,
+      "original": "And Fir'awn, that he used to punish with pegs (by tying them onto them).",
+      "spoken": "And Fir'awn, that he used to punish with pegs by tying them onto them."
+    },
+    {
+      "surah": 89,
+      "ayah": 11,
+      "original": "(Those) who rebelled in the cities.",
+      "spoken": "Those who rebelled in the cities."
+    },
+    {
+      "surah": 89,
+      "ayah": 15,
+      "original": "But man, whenever his Lord tests him by giving him honour and favour, so he then says, 'My Lord has honoured me.'",
+      "spoken": "But man, whenever his Lord tests him by giving him honour and favour, so he then says, My Lord has honoured me."
+    },
+    {
+      "surah": 89,
+      "ayah": 16,
+      "original": "And if He tests him and restricts his livelihood upon him, so he says, 'My Lord has dishonoured me.'",
+      "spoken": "And if He tests him and restricts his livelihood upon him, so he says, My Lord has dishonoured me."
+    },
+    {
+      "surah": 89,
+      "ayah": 22,
+      "original": "And when the command of your Lord comes, and the angels (come) in row upon row.",
+      "spoken": "And when the command of your Lord comes, and the angels come in row upon row."
+    },
+    {
+      "surah": 89,
+      "ayah": 23,
+      "original": "And on that Day, Hell is brought (near), (then) on that Day, man will reflect, but where is the time now to reflect?",
+      "spoken": "And on that Day, Hell is brought near, then on that Day, man will reflect, but where is the time now to reflect?"
+    },
+    {
+      "surah": 89,
+      "ayah": 24,
+      "original": "He will say, 'Alas! Had I somehow sent some good deeds ahead during my lifetime.'",
+      "spoken": "He will say, Alas! Had I somehow sent some good deeds ahead during my lifetime."
+    },
+    {
+      "surah": 89,
+      "ayah": 27,
+      "original": "(It will be said to the pious) 'O satisfied soul.'",
+      "spoken": "It will be said to the pious O satisfied soul."
+    },
+    {
+      "surah": 89,
+      "ayah": 28,
+      "original": "'Return towards your Lord, in the state that you are content with Him, and He is content with you.'",
+      "spoken": "Return towards your Lord, in the state that you are content with Him, and He is content with you."
+    },
+    {
+      "surah": 89,
+      "ayah": 29,
+      "original": "'Then enter (the ranks of) My chosen bondsmen.'",
+      "spoken": "Then enter the ranks of My chosen bondsmen."
+    },
+    {
+      "surah": 89,
+      "ayah": 30,
+      "original": "'And enter My Paradise.'",
+      "spoken": "And enter My Paradise."
+    },
+    {
+      "surah": 90,
+      "ayah": 1,
+      "original": "I swear an oath by this city (i.e. Makkah Mukarramah).",
+      "spoken": "I swear an oath by this city that is Makkah Mukarramah."
+    },
+    {
+      "surah": 90,
+      "ayah": 2,
+      "original": "That (because) O Beloved, you are present in this city.",
+      "spoken": "That because O Beloved, you are present in this city."
+    },
+    {
+      "surah": 90,
+      "ayah": 3,
+      "original": "And by the oath of your father Ibrahim, and by his progeny; that is you (O Beloved).",
+      "spoken": "And by the oath of your father Ibrahim, and by his progeny; that is you O Beloved."
+    },
+    {
+      "surah": 90,
+      "ayah": 6,
+      "original": "He says, 'I have destroyed huge amounts of wealth.'",
+      "spoken": "He says, I have destroyed huge amounts of wealth."
+    },
+    {
+      "surah": 90,
+      "ayah": 10,
+      "original": "And We guided him to the two conspicuous paths (of good and evil).",
+      "spoken": "And We guided him to the two conspicuous paths of good and evil."
+    },
+    {
+      "surah": 90,
+      "ayah": 13,
+      "original": "(It is) to free a slave.",
+      "spoken": "It is to free a slave."
+    },
+    {
+      "surah": 90,
+      "ayah": 15,
+      "original": "To an orphan (who is) the next of kin.",
+      "spoken": "To an orphan who is the next of kin."
+    },
+    {
+      "surah": 90,
+      "ayah": 16,
+      "original": "Or to a poor person lying in dust (i.e. afflicted with misery).",
+      "spoken": "Or to a poor person lying in dust that is afflicted with misery."
+    },
+    {
+      "surah": 90,
+      "ayah": 19,
+      "original": "And those who denied Our verses, they are the people of the left side (i.e. the evil ones).",
+      "spoken": "And those who denied Our verses, they are the people of the left side that is the evil ones."
+    },
+    {
+      "surah": 90,
+      "ayah": 20,
+      "original": "Upon them is Fire; (after they are) thrown into it, it is closed up from above.",
+      "spoken": "Upon them is Fire; after they are thrown into it, it is closed up from above."
+    }
+  ],
+  "errors": [],
+  "timestamp": "2026-11-28T13:26:40.742010+00:00"
+}

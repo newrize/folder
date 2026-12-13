@@ -1,0 +1,165 @@
+{
+  "source": "https://newrize.com/app/assets/original/quran",
+  "range": [
+    105,
+    114
+  ],
+  "valid_ayahs": 48,
+  "surah_counts": {
+    "105": 5,
+    "106": 4,
+    "107": 7,
+    "108": 3,
+    "109": 6,
+    "110": 3,
+    "111": 5,
+    "112": 4,
+    "113": 5,
+    "114": 6
+  },
+  "spoken_characters": 2612,
+  "estimated_full_cost_usd": "0.039180",
+  "changed_for_speech": 23,
+  "changes": [
+    {
+      "surah": 105,
+      "ayah": 5,
+      "original": "So, He made them like the leftover consumed leaves of harvest (i.e. husk).",
+      "spoken": "So, He made them like the leftover consumed leaves of harvest that is husk."
+    },
+    {
+      "surah": 106,
+      "ayah": 2,
+      "original": "(Allah gave them) the inclination during both of their (business) journeys in the winter and the summer.",
+      "spoken": "Allah gave them the inclination during both of their business journeys in the winter and the summer."
+    },
+    {
+      "surah": 106,
+      "ayah": 3,
+      "original": "So, they should worship the Lord of this House (i.e. of the Ka'bah).",
+      "spoken": "So, they should worship the Lord of this House that is of the Ka'bah."
+    },
+    {
+      "surah": 107,
+      "ayah": 3,
+      "original": "And does not encourage (others) to feed the needy.",
+      "spoken": "And does not encourage others to feed the needy."
+    },
+    {
+      "surah": 107,
+      "ayah": 7,
+      "original": "And refuse to give (small) things of use when asked.",
+      "spoken": "And refuse to give small things of use when asked."
+    },
+    {
+      "surah": 109,
+      "ayah": 1,
+      "original": "Say you (O Beloved), 'O disbelievers!'",
+      "spoken": "Say you O Beloved, O disbelievers!"
+    },
+    {
+      "surah": 111,
+      "ayah": 4,
+      "original": "And his wife (too), carrying the bundle of wood on her head.",
+      "spoken": "And his wife too, carrying the bundle of wood on her head."
+    },
+    {
+      "surah": 111,
+      "ayah": 5,
+      "original": "A rope made from date palm fibre (will be) around her neck.",
+      "spoken": "A rope made from date palm fibre will be around her neck."
+    },
+    {
+      "surah": 112,
+      "ayah": 1,
+      "original": "Say you (O Beloved), 'He is Allah, He is One.'",
+      "spoken": "Say you O Beloved, He is Allah, He is One."
+    },
+    {
+      "surah": 112,
+      "ayah": 2,
+      "original": "'Allah is the Independent.'",
+      "spoken": "Allah is the Independent."
+    },
+    {
+      "surah": 112,
+      "ayah": 3,
+      "original": "'He has no offspring, nor is He born from anyone.'",
+      "spoken": "He has no offspring, nor is He born from anyone."
+    },
+    {
+      "surah": 112,
+      "ayah": 4,
+      "original": "'And there is no one equal to Him.'",
+      "spoken": "And there is no one equal to Him."
+    },
+    {
+      "surah": 113,
+      "ayah": 1,
+      "original": "Say you (O Beloved), 'I take refuge in the One Who is the Creator of the daybreak.'",
+      "spoken": "Say you O Beloved, I take refuge in the One Who is the Creator of the daybreak."
+    },
+    {
+      "surah": 113,
+      "ayah": 2,
+      "original": "'From the evil of His entire creation.'",
+      "spoken": "From the evil of His entire creation."
+    },
+    {
+      "surah": 113,
+      "ayah": 3,
+      "original": "'And from the evil of the darkness (of the night) when it sets in.'",
+      "spoken": "And from the evil of the darkness of the night when it sets in."
+    },
+    {
+      "surah": 113,
+      "ayah": 4,
+      "original": "'And from the evil of those female (magicians) who blow onto knots.'",
+      "spoken": "And from the evil of those female magicians who blow onto knots."
+    },
+    {
+      "surah": 113,
+      "ayah": 5,
+      "original": "'And from the evil of the envier when he envies me.'",
+      "spoken": "And from the evil of the envier when he envies me."
+    },
+    {
+      "surah": 114,
+      "ayah": 1,
+      "original": "Say you (O Beloved), 'I take refuge in the One Who is the Lord of all the people.'",
+      "spoken": "Say you O Beloved, I take refuge in the One Who is the Lord of all the people."
+    },
+    {
+      "surah": 114,
+      "ayah": 2,
+      "original": "'In the King of all the people.'",
+      "spoken": "In the King of all the people."
+    },
+    {
+      "surah": 114,
+      "ayah": 3,
+      "original": "'In the God of all the people.'",
+      "spoken": "In the God of all the people."
+    },
+    {
+      "surah": 114,
+      "ayah": 4,
+      "original": "'From the evil of the one who inculcates evil thoughts in the hearts and withdraws (when one engages himself in the remembrance of Allah).'",
+      "spoken": "From the evil of the one who inculcates evil thoughts in the hearts and withdraws when one engages himself in the remembrance of Allah."
+    },
+    {
+      "surah": 114,
+      "ayah": 5,
+      "original": "'Those who inculcate evil whispers into the hearts of the people.'",
+      "spoken": "Those who inculcate evil whispers into the hearts of the people."
+    },
+    {
+      "surah": 114,
+      "ayah": 6,
+      "original": "'(From amongst) Jinn and mankind.'",
+      "spoken": "From amongst Jinn and mankind."
+    }
+  ],
+  "errors": [],
+  "timestamp": "2026-11-28T13:04:55.519106+00:00"
+}
